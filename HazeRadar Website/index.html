@@ -76,7 +76,7 @@
             <div class="header-container-links">
                 <a href="#haze-prediction-section" class="dropdown-link border-b text-center" data-i18n="nav_haze_prediction">Haze Prediction</a>
                 <a href="#haze-metrics-panel" class="dropdown-link border-b text-center" data-i18n="nav_key_matrix">Key Matrix</a>
-                <a href="#photo-uploader-panel" class="dropdown-link text-center" data-i18n="nav_cloud_vision">CloudVision</a>
+                <a href="#photo-uploader-panel" class="dropdown-link text-center" data-i18n="nav_cloud_vision">CrowdVision</a>
             </div>
         </nav>
     </header>
@@ -169,12 +169,12 @@
                             <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
                             <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
                         </svg>
-                        CloudVision Insight
+                        CrowdVision Insight
                     </h3>
 
                     <div class="panel-info-box">
                         <p class="panel-info-text" data-i18n="cv_explanation">
-                            Use CloudVision to see if you are in a safe environment.
+                            Use CrowdVision to see if you are in a safe environment.
                         </p>
                     </div>
                     
@@ -182,21 +182,32 @@
                         <input type="file" id="fileElem" multiple accept="image/*" class="hidden">
                         
                         <svg xmlns="http://www.w3.org/2000/svg" class="upload-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
                         </svg>
                         
                         <p class="drop-area-text">
-                            <span class="drop-area-link" id="file-browse-link" data-i18n="cv_browse_link">Click to browse</span> 
+                            <span class="drop-area-link" id="file-browse-link" data-i18n="cv_browse_link">Click to browse</span>
                             <span data-i18n="cv_drag_drop">or drag and drop</span>
                         </p>
                         <p class="drop-area-subtext" data-i18n="cv_file_type">PNG, JPG, or JPEG (Max 5MB per file)</p>
-                        <div id="file-list" class="file-list">
-                            </div>
+
+                        <div id="file-list" class="file-list"></div>
                     </div>
-                    
+
+                    <!-- PREVIEW & RESULT DARI CLOUDVISION -->
+                    <div class="cv-analysis-wrapper">
+                        <img id="preview" class="cv-preview-image hidden" alt="CloudVision photo preview" />
+                        
+                        <!-- tambahkan panel-info-box untuk pakai gaya card utama -->
+                        <div id="result" class="panel-info-box cv-result-box hidden"></div>
+                    </div>
+
                     <button id="upload-button" class="btn-secondary" disabled data-i18n="cv_button_analyze">
-                        Analyze Photo with CloudVision
+                        Analyze Photo with CrowdVision
                     </button>
+
+
                 </div>
                 
                 <div id="haze-insight-panel" class="uploader-panel">
@@ -213,13 +224,17 @@
                         </p>
                     </div>
                     
-                    <img src="https://placehold.co/400x224/f97316/ffffff?text=SIMULATION+MAP+PREVIEW"
-                         onerror="this.onerror=null; this.src='https://placehold.co/400x224/f97316/ffffff?text=SIMULATION+MAP+PREVIEW'"
+                    <img src="https://placehold.co/400x224/f97316/ffffff?text=THEORETICAL+SIMULATION+TOOL"
+                         onerror="this.onerror=null; this.src='https://placehold.co/400x224/f97316/ffffff?text=THEORETICAL+SIMULATION+TOOL'"
                          alt="Simulation Map Preview"
                          class="simulation-img"
                     />
                     
-                    <a href="simulation.html" class="btn-secondary text-center" data-i18n="haze_insight_button">
+                    <!-- UPDATED LINK to use the live URL and open in a new tab -->
+                    <a href="http://haze-radargnnmodelstimulation-production.up.railway.app/" 
+                       target="_blank"
+                       class="btn-secondary text-center" 
+                       data-i18n="haze_insight_button">
                         Start Simulation Tool
                     </a>
                 </div>
@@ -236,7 +251,7 @@
         <div class="team-info-text-box">
             <h2 class="team-info-header" data-i18n="footer_mission_header">Our Team & Mission</h2>
             <p class="team-info-text" data-i18n="footer_mission_text">
-                HazeRadar is built by a dedicated team focused on environmental technology and data science. We strive to provide accurate, predictive modeling for smoke and haze events across Southeast Asia. Our platform leverages advanced satellite data and machine learning (CloudVision) to empower local communities with critical air quality information, promoting public health and informed decision-decision-making.
+                HazeRadar is built by a dedicated team focused on environmental technology and data science. We strive to provide accurate, predictive modeling for smoke and haze events across Southeast Asia. Our platform leverages advanced satellite data and machine learning (CrowdVision) to empower local communities with critical air quality information, promoting public health and informed decision-decision-making.
             </p>
             <div class="mt-8">
                 <a href="#haze-prediction-section" class="btn-primary" data-i18n="footer_back_to_map">

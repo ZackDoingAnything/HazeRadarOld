@@ -6,7 +6,7 @@ const translations = {
         'title': 'HazeRadar: 3-Day Smoke Prediction',
         'nav_haze_prediction': 'Haze Prediction',
         'nav_key_matrix': 'Key Matrix',
-        'nav_cloud_vision': 'CloudVision',
+        'nav_cloud_vision': 'CrowdVision',
 
         // CONTROL PANEL (Map Sidebar)
         'timeline_header': 'Prediction Timeline',
@@ -28,12 +28,12 @@ const translations = {
         'metric_visibility': 'Visibility',
 
         // CLOUDVISION PANEL
-        'cv_header': 'CloudVision Insight',
-        'cv_explanation': 'Use CloudVision to see if you are in a safe environment.',
+        'cv_header': 'CrowdVision Insight',
+        'cv_explanation': 'Use CrowdVision to see if you are in a safe environment.',
         'cv_browse_link': 'Click to browse',
         'cv_drag_drop': 'or drag and drop',
         'cv_file_type': 'PNG, JPG, or JPEG (Max 5MB per file)',
-        'cv_button_analyze': 'Analyze Photo with CloudVision',
+        'cv_button_analyze': 'Analyze Photo with CrowdVision',
         'cv_button_analyze_count': 'Analyze {count} Photo',
         'api_title_analyzing': 'Analyzing...',
         
@@ -44,7 +44,7 @@ const translations = {
         
         // FOOTER & OTHER
         'footer_mission_header': 'Our Team & Mission',
-        'footer_mission_text': 'HazeRadar is built by a dedicated team focused on environmental technology and data science. We strive to provide accurate, predictive modeling for smoke and haze events across Southeast Asia. Our platform leverages advanced satellite data and machine learning (CloudVision) to empower local communities with critical air quality information, promoting public health and informed decision-decision-making.',
+        'footer_mission_text': 'HazeRadar is built by a dedicated team focused on environmental technology and data science. We strive to provide accurate, predictive modeling for smoke and haze events across Southeast Asia. Our platform leverages advanced satellite data and machine learning (CrowdVision) to empower local communities with critical air quality information, promoting public health and informed decision-decision-making.',
         'footer_back_to_map': 'Back to Map',
         'modal_close': 'Close',
         
@@ -56,7 +56,7 @@ const translations = {
         'api_file_type_error': 'File {name} is not a supported image type (PNG/JPG/JPEG).',
         'api_file_size_limit': 'File {name} exceeds the {size}MB limit.',
         'api_analysis_required': 'Please select files before attempting AI analysis.',
-        'api_title_complete': 'CloudVision Analysis Complete (AQI: {aqi})',
+        'api_title_complete': 'CrowdVision Analysis Complete (AQI: {aqi})',
         'api_title_message': 'Message',
     },
     // Bahasa Indonesia (id)
@@ -64,7 +64,7 @@ const translations = {
         'title': 'HazeRadar: Prediksi Asap 3 Hari',
         'nav_haze_prediction': 'Prediksi Asap',
         'nav_key_matrix': 'Matriks Kunci',
-        'nav_cloud_vision': 'CloudVision',
+        'nav_cloud_vision': 'CrowdVision',
         
         'timeline_header': 'Garis Waktu Prediksi',
         'time_now': 'Sekarang',
@@ -83,12 +83,12 @@ const translations = {
         'metric_wind_speed': 'Kecepatan Angin',
         'metric_visibility': 'Jarak Pandang',
 
-        'cv_header': 'Wawasan CloudVision',
-        'cv_explanation': 'Gunakan CloudVision untuk melihat apakah Anda berada di lingkungan yang aman.',
+        'cv_header': 'Wawasan CrowdVision',
+        'cv_explanation': 'Gunakan CrowdVision untuk melihat apakah Anda berada di lingkungan yang aman.',
         'cv_browse_link': 'Klik untuk menelusuri',
         'cv_drag_drop': 'atau seret dan lepas',
         'cv_file_type': 'PNG, JPG, atau JPEG (Maksimal 5MB per file)',
-        'cv_button_analyze': 'Analisis Foto dengan CloudVision',
+        'cv_button_analyze': 'Analisis Foto dengan CrowdVision',
         'cv_button_analyze_count': 'Analisis {count} Foto',
         'api_title_analyzing': 'Menganalisis...',
         
@@ -98,7 +98,7 @@ const translations = {
         'haze_insight_button': 'Mulai Alat Simulasi',
         
         'footer_mission_header': 'Tim & Misi Kami',
-        'footer_mission_text': 'HazeRadar dibangun oleh tim berdedikasi yang berfokus pada teknologi lingkungan dan ilmu data. Kami berusaha untuk menyediakan pemodelan prediksi yang akurat untuk peristiwa asap dan kabut di seluruh Asia Tenggara. Platform kami memanfaatkan data satelit canggih dan pembelajaran mesin (CloudVision) untuk memberdayakan komunitas lokal dengan informasi kualitas udara yang penting, mempromosikan kesehatan masyarakat dan pengambilan keputusan yang terinformasi.',
+        'footer_mission_text': 'HazeRadar dibangun oleh tim berdedikasi yang berfokus pada teknologi lingkungan dan ilmu data. Kami berusaha untuk menyediakan pemodelan prediksi yang akurat untuk peristiwa asap dan kabut di seluruh Asia Tenggara. Platform kami memanfaatkan data satelit canggih dan pembelajaran mesin (CrowdVision) untuk memberdayakan komunitas lokal dengan informasi kualitas udara yang penting, mempromosikan kesehatan masyarakat dan pengambilan keputusan yang terinformasi.',
         'footer_back_to_map': 'Kembali ke Peta',
         'modal_close': 'Tutup',
 
@@ -109,7 +109,7 @@ const translations = {
         'api_file_type_error': 'File {name} bukan jenis gambar yang didukung (PNG/JPG/JPEG).',
         'api_file_size_limit': 'File {name} melebihi batas {size}MB.',
         'api_analysis_required': 'Harap pilih file sebelum mencoba analisis AI.',
-        'api_title_complete': 'Analisis CloudVision Selesai (AQI: {aqi})',
+        'api_title_complete': 'Analisis CrowdVision Selesai (AQI: {aqi})',
         'api_title_message': 'Pesan',
     },
     // Javanese (jv) - Replacing Hindi
@@ -117,7 +117,7 @@ const translations = {
         'title': 'HazeRadar: Predhiksi Asep 3 Dinten',
         'nav_haze_prediction': 'Predhiksi Asep',
         'nav_key_matrix': 'Matriks Utama',
-        'nav_cloud_vision': 'CloudVision',
+        'nav_cloud_vision': 'CrowdVision',
         
         'timeline_header': 'Garis Wektu Predhiksi',
         'time_now': 'Saiki',
@@ -136,12 +136,12 @@ const translations = {
         'metric_wind_speed': 'Kacepetan Angin',
         'metric_visibility': 'Jarak Pandang',
         
-        'cv_header': 'Wawasan CloudVision',
-        'cv_explanation': 'Gunakake CloudVision kanggo ndeleng menawi sampeyan ana ing lingkungan sing aman.',
+        'cv_header': 'Wawasan CrowdVision',
+        'cv_explanation': 'Gunakake CrowdVision kanggo ndeleng menawi sampeyan ana ing lingkungan sing aman.',
         'cv_browse_link': 'Klik kanggo ndeleng',
         'cv_drag_drop': 'utawa seret lan culake',
         'cv_file_type': 'PNG, JPG, utawa JPEG (Maksimal 5MB saben file)',
-        'cv_button_analyze': 'Analisis Foto karo CloudVision',
+        'cv_button_analyze': 'Analisis Foto karo CrowdVision',
         'cv_button_analyze_count': 'Analisis {count} Foto',
         'api_title_analyzing': 'Nganalisis...',
         
@@ -151,7 +151,7 @@ const translations = {
         'haze_insight_button': 'Miwiti Piranti Simulasi',
         
         'footer_mission_header': 'Tim lan Misi Kita',
-        'footer_mission_text': 'HazeRadar digawe dening tim khusus sing fokus ing teknologi lingkungan lan ilmu data. Kita ngupayakake nyedhiyakake modhèl prediksi sing akurat kanggo kedadeyan asep lan kabut ing saindhènging Asia Kidul-Wétan. Platform kita nggunakake data satelit majeng lan pambelajaran mesin (CloudVision) kanggo menehi informasi kualitas udara sing penting marang komunitas lokal, ningkatake kesehatan masyarakat lan njupuk keputusan sing informatif.',
+        'footer_mission_text': 'HazeRadar digawe dening tim khusus sing fokus ing teknologi lingkungan lan ilmu data. Kita ngupayakake nyedhiyakake modhèl prediksi sing akurat kanggo kedadeyan asep lan kabut ing saindhènging Asia Kidul-Wétan. Platform kita nggunakake data satelit majeng lan pambelajaran mesin (CrowdVision) kanggo menehi informasi kualitas udara sing penting marang komunitas lokal, ningkatake kesehatan masyarakat lan njupuk keputusan sing informatif.',
         'footer_back_to_map': 'Bali menyang Peta',
         'modal_close': 'Tutup',
         
@@ -162,7 +162,7 @@ const translations = {
         'api_file_type_error': 'File {name} dudu jinis gambar sing didhukung (PNG/JPG/JPEG).',
         'api_file_size_limit': 'File {name} ngluwihi wates {size}MB.',
         'api_analysis_required': 'Mangga pilih file sadurunge nyoba analisis AI.',
-        'api_title_complete': 'Analisis CloudVision Rampung (AQI: {aqi})',
+        'api_title_complete': 'Analisis CrowdVision Rampung (AQI: {aqi})',
         'api_title_message': 'Pesen',
     }
 };
@@ -198,6 +198,156 @@ const affectedAreasData = [
 let map; 
 let currentTileLayer;
 let geoJsonLayer;
+
+// --- HAZE GNN API CONFIG (MAP BACKEND) ---
+const HAZE_API_BASE_URL = window.NEXT_PUBLIC_API_URL || 'https://gnn_model-haze-radargnnmodel-production.up.railway.app' ;
+
+const hazeAPI = {
+    // Health check
+    async getHealth() {
+        const response = await fetch(`${HAZE_API_BASE_URL}/health`);
+        return response.json();
+    },
+
+    // Single prediction (per lokasi / provinsi)
+    async getPrediction(data) {
+        const response = await fetch(`${HAZE_API_BASE_URL}/predict`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(data)
+        });
+        return response.json();
+    },
+
+    // 72-hour forecast (kalau nanti mau dipakai overlay)
+    async getForecast(hours = 72) {
+        const response = await fetch(`${HAZE_API_BASE_URL}/forecast`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ hours, include_uncertainty: true })
+        });
+        return response.json();
+    },
+
+    // Haze Horizon simulation (klik peta untuk simulasi kebakaran, bisa ditambah belakangan)
+    async simulateFire(lat, lng, intensity, hours = 24) {
+        const response = await fetch(`${HAZE_API_BASE_URL}/haze-horizon`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                fire_latitude: lat,
+                fire_longitude: lng,
+                fire_intensity: intensity,
+                simulation_hours: hours
+            })
+        });
+        return response.json();
+    }
+};
+
+function getRegionKeyFromFeature(feature) {
+    const props = feature.properties || {};
+    return (
+        props.KODE_KAB ||
+        props.KABUPATEN ||
+        props.KODE_PROV ||
+        props.PROVINSI ||
+        feature.id
+    );
+}
+
+// Bangun HTML kecil yang disisipkan ke dalam popup
+function buildRegionAnalysisHTML(analysis) {
+    if (!analysis) return '';
+
+    // Kalau backend ngirim di field "prediction", gunakan itu; kalau tidak, pakai objeknya langsung
+    const result = analysis.prediction || analysis;
+
+    const pm25 = result.predicted_pm25 ?? result.pm25 ?? result.pm_25;
+    const aqi = result.predicted_aqi ?? result.aqi;
+    const category = result.category || result.aqi_category;
+    const confidence = result.confidence ?? result.model_confidence;
+    const note = result.health_message || result.health_advice || '';
+
+    const hasCore = pm25 != null || aqi != null || category || confidence != null || note;
+
+    // Fallback: kalau struktur data beda, tampilkan raw JSON
+    if (!hasCore) {
+        return `
+            <hr class="popup-divider" />
+            <div class="popup-subheader">GNN Haze Insight</div>
+            <pre class="popup-raw-json">${JSON.stringify(result, null, 2)}</pre>
+        `;
+    }
+
+    let html = `
+        <hr class="popup-divider" />
+        <div class="popup-subheader">GNN Haze Insight</div>
+        <ul class="popup-metric-list">
+    `;
+
+    if (aqi != null) {
+        html += `<li><span>AQI (predicted)</span><span>${aqi}</span></li>`;
+    }
+    if (pm25 != null) {
+        html += `<li><span>PM2.5</span><span>${pm25} µg/m³</span></li>`;
+    }
+    if (category) {
+        html += `<li><span>Category</span><span>${category}</span></li>`;
+    }
+    if (confidence != null) {
+        html += `<li><span>Model confidence</span><span>${confidence}%</span></li>`;
+    }
+    html += `</ul>`;
+
+    if (note) {
+        html += `<p class="popup-note">${note}</p>`;
+    }
+
+    return html;
+}
+
+async function fetchRegionAnalysisForLayer(feature, layer) {
+    const key = getRegionKeyFromFeature(feature);
+    if (!key || !map) return;
+
+    // Sudah pernah di-request: langsung pakai cache
+    if (regionAnalysisCache.has(key)) {
+        const cached = regionAnalysisCache.get(key);
+        const html = buildRegionAnalysisHTML(cached);
+        if (html && layer.basePopupContent) {
+            layer.setPopupContent(layer.basePopupContent + html);
+        }
+        return;
+    }
+
+    try {
+        const bounds = layer.getBounds();
+        const center = bounds.getCenter();
+
+        // Payload minimal: lat / lng; kamu bisa tambah param lain sesuai backend
+        const payload = {
+            latitude: center.lat,
+            longitude: center.lng,
+            hours_ahead: 24,
+            include_uncertainty: true
+        };
+
+        const prediction = await hazeAPI.getPrediction(payload);
+        regionAnalysisCache.set(key, prediction);
+
+        const html = buildRegionAnalysisHTML(prediction);
+        if (html && layer.basePopupContent) {
+            layer.setPopupContent(layer.basePopupContent + html);
+        }
+    } catch (err) {
+        console.error('Failed to fetch GNN haze analysis for region:', err);
+    }
+}
+
+// Cache analisis per provinsi (supaya 1 provinsi tidak berkali-kali call API)
+const regionAnalysisCache = new Map();
+
 
 // Define the dark and light tile layers
 const DARK_TILE_LAYER = 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png';
@@ -517,14 +667,25 @@ const highlightStyle = {
     fillOpacity: 0.7
 };
 
+
+
 function onEachFeature(feature, layer) {
     let popupContent = '';
     const props = feature.properties;
-    const name = props.NAMA_KAB || props.NAMA_KOTA || props.NAME || props.nama || props.Name;
+    const name =
+        props.NAMA_KAB ||
+        props.NAMA_KOTA ||
+        props.NAME ||
+        props.nama ||
+        props.Name ||
+        props.PROVINSI;
 
-    if (name) { popupContent += `<div class="popup-header">${name}</div>`; } 
-    else { popupContent += `<div class="popup-header">GeoJSON Feature</div>`; }
-    
+    if (name) {
+        popupContent += `<div class="popup-header">${name}</div>`;
+    } else {
+        popupContent += `<div class="popup-header">GeoJSON Feature</div>`;
+    }
+
     if (props) {
         popupContent += '<table class="popup-content-table">';
         for (const key in props) {
@@ -540,8 +701,10 @@ function onEachFeature(feature, layer) {
     } else {
         popupContent += '<p>No properties found for this feature.</p>';
     }
-    
-    layer.bindPopup(popupContent, { maxHeight: 200 });
+
+    // Bind popup awal + simpan base content untuk ditambah GNN
+    layer.bindPopup(popupContent, { maxHeight: 220 });
+    layer.basePopupContent = popupContent;
 
     layer.on({
         mouseover: function (e) {
@@ -549,6 +712,17 @@ function onEachFeature(feature, layer) {
             l.setStyle(highlightStyle);
             if (!L.Browser.ie && !L.Browser.opera && !L.Browser.edge) {
                 l.bringToFront();
+            }
+
+            // Buka popup & tampilkan status "Loading..." dulu
+            l.openPopup();
+            if (!l._gnnRequested) {
+                l._gnnRequested = true;
+                l.setPopupContent(
+                    l.basePopupContent +
+                    `<hr class="popup-divider"><div class="popup-subheader">GNN Haze Insight</div><p class="popup-note">Loading analysis...</p>`
+                );
+                fetchRegionAnalysisForLayer(feature, l);
             }
         },
         mouseout: function (e) {
@@ -710,73 +884,227 @@ function renderFileList() {
 }
 
 // Process files from either drag/drop or input click
+// Process files from either drag/drop or input click
 function handleFiles(files) {
-    const maxFiles = 3;
+    const maxFiles = 1; // kita analisis satu foto per kali jalan
     const maxSizeMB = 5;
     const maxSizeBytes = maxSizeMB * 1024 * 1024;
-    
+
     for (let i = 0; i < files.length; i++) {
         const file = files[i];
-        
+
         if (!file.type.startsWith('image/')) {
-            showMessage('api_title_message', 'api_file_type_error', {}, { name: file.name });
+            // kalau sebelumnya pakai showMessage, bisa di-skip atau dibiarkan
+            // showMessage('api_title_message', 'api_file_type_error', {}, { name: file.name });
             continue;
         }
-        
+
         if (file.size > maxSizeBytes) {
-            showMessage('api_title_message', 'api_file_size_limit', {}, { name: file.name, size: maxSizeMB });
+            // showMessage('api_title_message', 'api_file_size_limit', {}, { name: file.name, size: maxSizeMB });
             continue;
         }
-        
+
         if (uploadedFiles.length < maxFiles) {
-            uploadedFiles.push(file);
+            // Selalu pakai foto terbaru sebagai target analisis
+            uploadedFiles = [file];
         } else {
-            showMessage('api_title_message', 'api_limit_reached', {}, { count: maxFiles });
+            // showMessage('api_title_message', 'api_limit_reached', {}, { count: maxFiles });
             break;
         }
     }
-    
-    fileElem.value = ''; 
-    renderFileList();
+
+    // --- UPDATE PREVIEW ---
+    const previewImg = document.getElementById('preview');
+    if (previewImg) {
+        if (uploadedFiles.length > 0) {
+            previewImg.src = URL.createObjectURL(uploadedFiles[0]);
+            previewImg.classList.remove('hidden');
+        } else {
+            previewImg.classList.add('hidden');
+            previewImg.src = '';
+        }
+    }
+
+    // --- RESET HASIL ANALISIS SEBELUMNYA ---
+    const resultBox = document.getElementById('result');
+    if (resultBox) {
+        resultBox.innerHTML = '';          // hapus teks hasil lama
+        resultBox.classList.add('hidden'); // sembunyikan sampai analisis berikutnya
+    }
+
+    // Kembalikan teks tombol ke default (kalau sebelumnya sempat "Analyzing...")
+    uploadButton.textContent = t('cv_button_analyze');
+
+    // Reset input & render ulang daftar file
+    fileElem.value = '';
+    renderFileList(); // fungsi ini yang mengatur disabled/enabled tombol berdasarkan uploadedFiles
 }
+
+
 
 // --- MOCK API INTEGRATION FUNCTION ---
 async function uploadFile() {
+    // --- CrowdVision suggestions (based on prediction) ---
+    const CROWDVISION_SUGGESTIONS_HAZY = [
+        "Limit outdoor activities.",
+        "Wear a mask if you need to go outside.",
+        "Keep windows and doors closed to reduce smoke.",
+        "Follow official air quality updates.",
+        "Drink plenty of water and rest well."
+    ];
+
+    const CROWDVISION_SUGGESTIONS_CLEAR = [
+        "Air is relatively clean, enjoy outdoor activities wisely.",
+        "Open windows to improve indoor air circulation.",
+        "Stay prepared in case conditions change suddenly.",
+        "Protect your lungs by avoiding smoke exposure.",
+        "Share air quality information with people around you."
+    ];
+
+
     if (uploadedFiles.length === 0) {
-        showMessage('api_title_message', 'api_analysis_required'); 
         return;
     }
 
-    uploadButton.textContent = t('api_title_analyzing'); 
+    const fileToAnalyze = uploadedFiles[0];
+    const formData = new FormData();
+    formData.append("image", fileToAnalyze);
+
+    // Update state tombol
+    uploadButton.textContent = t('api_title_analyzing');
     uploadButton.disabled = true;
 
-    // Simulate network latency
-    await new Promise(resolve => setTimeout(resolve, 2500)); 
-
-    let mockAQI = 0;
-    let safetyMessageKey = "";
-
-    if (uploadedFiles.length === 3) {
-        mockAQI = 168;
-        safetyMessageKey = 'api_unhealthy_severe';
-    } else if (uploadedFiles.length === 2) {
-        mockAQI = 115;
-        safetyMessageKey = 'api_unhealthy_sensitive';
-    } else { // 1 file
-        mockAQI = 72;
-        safetyMessageKey = 'api_moderate';
+    const resultBox = document.getElementById('result');
+    if (resultBox) {
+        resultBox.classList.remove('hidden');
+        resultBox.innerHTML = '⏳ Analyzing...';
     }
-    
-    showMessage(
-        'api_title_complete', 
-        safetyMessageKey, 
-        { aqi: mockAQI }, 
-        {} 
-    );
-    
-    uploadedFiles = [];
-    renderFileList(); 
+
+    try {
+        const response = await fetch("https://haze-radarcrowdvision-production.up.railway.app/predict", {
+            method: "POST",
+            body: formData
+        });
+
+        // Baca sebagai text dulu
+        const rawText = await response.text();
+
+        if (!response.ok) {
+            // Kalau status 4xx/5xx, tunjukkan info status + sedikit isi body
+            const snippet = rawText.slice(0, 200);
+            throw new Error(`Server error (${response.status}): ${snippet}`);
+        }
+
+        let data;
+        try {
+            data = JSON.parse(rawText);
+        } catch (e) {
+            // Kalau bukan JSON, tampilkan cuplikan respon
+            const snippet = rawText.slice(0, 200);
+            throw new Error(`Server returned non-JSON response: ${snippet}`);
+        }
+
+        console.log('CrowdVision response:', data);
+
+        if (!data || data.success === false) {
+            const errorMessage = data?.error || 'Unknown error.';
+            if (resultBox) {
+                resultBox.innerHTML = "⚠️ Analysis failed: " + errorMessage;
+            }
+            return;
+        }
+
+        // Ambil nilai dari API
+        // Ambil nilai dari API
+        const prediction = data.prediction || 'Unknown';
+        const confidence = data.confidence ?? null;           // tidak akan ditampilkan
+        const visibilityScore = data.visibility_score ?? null;
+        const metrics = data.metrics || {};
+        const contrast = metrics.contrast ?? null;            // tidak akan ditampilkan
+        const edgeDensity = metrics.edge_density ?? null;
+        const brightness = metrics.brightness ?? null;
+
+        // Tentukan daftar saran berdasarkan prediction
+        let suggestions = [];
+        const predLower = (prediction || '').toLowerCase();
+
+        if (
+            predLower.includes('haze') ||
+            predLower.includes('hazy') ||
+            predLower.includes('smoke')
+        ) {
+            suggestions = CROWDVISION_SUGGESTIONS_HAZY;
+        } else if (predLower.includes('clear')) {
+            suggestions = CROWDVISION_SUGGESTIONS_CLEAR;
+        }
+
+
+        // === Bangun HTML hasil analisis dengan gaya card CloudVision ===
+        let html = `
+                <div class="cv-result-header">
+                    <div class="cv-result-icon">✔</div>
+                    <div>
+                        <div class="cv-result-title">Analysis Complete</div>
+                        <div class="cv-result-subtitle">
+                            ${
+                                visibilityScore !== null
+                                    ? `Estimated visibility score: <span class="cv-chip">${visibilityScore}</span>`
+                                    : 'Latest CrowdVision snapshot'
+                            }
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cv-result-grid">
+                    <div class="cv-result-item">
+                        <span class="cv-label">Prediction</span>
+                        <span class="cv-value">${prediction}</span>
+                    </div>
+                    ${
+                        edgeDensity !== null
+                            ? `
+                    <div class="cv-result-item">
+                        <span class="cv-label">Edge Density</span>
+                        <span class="cv-value">${edgeDensity}%</span>
+                    </div>` : ''
+                    }
+                </div>
+
+                ${
+                    suggestions.length
+                        ? `
+                <div class="cv-divider"></div>
+                <div class="cv-result-suggestions">
+                    <span class="cv-label">You Must :</span>
+                    <ul class="cv-suggestions-list">
+                        ${suggestions.map(item => `<li>${item}</li>`).join('')}
+                    </ul>
+                </div>
+                ` : ''
+                }
+            `;
+
+
+
+        if (resultBox) {
+            resultBox.innerHTML = html;
+        }
+
+    } catch (error) {
+        console.error('CrowdVision error:', error);
+        if (resultBox) {
+            resultBox.innerHTML = "⚠️ Analysis failed: " + error.message;
+        }
+    } finally {
+        uploadButton.disabled = false;
+        uploadButton.textContent = t('cv_button_analyze');
+        uploadedFiles = [];
+        renderFileList();
+    }
 }
+
+
+
 
 // Drag-and-Drop Handlers
 function preventDefaults (e) {

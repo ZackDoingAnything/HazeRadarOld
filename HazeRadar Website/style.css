@@ -1,8 +1,8 @@
 /* --- CSS VARIABLES FOR COLORS --- */
 :root {
     /* New, Softer Light Mode Palette */
-    --color-bg-light: #dcf6ff; /* Soft Off-White/Cream (Was: #f3f4f6) */
-    --color-bg-card-light: #e9faff; /* White (Kept for panels/cards, slightly softer against new BG) */
+    --color-bg-light: #ffffffff; /* Soft Off-White/Cream (Was: #f3f4f6) */
+    --color-bg-card-light: #ffffffff; /* White (Kept for panels/cards, slightly softer against new BG) */
     --color-bg-inner-light: #f5f5f5; /* Lighter inner background (Was: #f9fafb) */
     --color-text-light: #2c3e50; /* Softer Dark Blue/Black (Was: #1f2937) */
     --color-text-subtle-light: #7f8c8d; /* Subtle text (Was: #6b7280) */
@@ -880,6 +880,131 @@ html, body {
 }
 .dark .drop-area-subtext { color: #9ca3af; }
 
+/* ===== CLOUDVISION PREVIEW & RESULT ===== */
+
+.cv-analysis-wrapper {
+    margin-top: 0.75rem;
+}
+
+/* Gaya preview gambar, selaras dengan card lain */
+.cv-preview-image {
+    width: 100%;
+    max-height: 240px;
+    object-fit: cover;
+    border-radius: 0.75rem;
+    margin-bottom: 0.75rem;
+    box-shadow: 0 10px 25px -12px rgba(0, 0, 0, 0.45);
+}
+
+/* Card hasil analisis: extend panel-info-box */
+.cv-result-box {
+    margin-bottom: 0;          /* panel-info-box sudah punya margin-bottom */
+    padding: 1rem 1.25rem;     /* sedikit lebih lega */
+    border-radius: 0.75rem;
+}
+
+.dark .cv-result-box {
+    background-color: #111827;  /* selaras panel gelap */
+    border-color: #1f2937;
+}
+
+.cv-result-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.cv-result-icon {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    background-color: rgba(34, 197, 94, 0.12); /* hijau lembut */
+    color: #22c55e;
+}
+
+.dark .cv-result-icon {
+    background-color: rgba(34, 197, 94, 0.16);
+}
+
+.cv-result-title {
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 0.2rem;
+}
+
+.cv-result-subtitle {
+    font-size: 0.8rem;
+    color: var(--color-text-subtle-light);
+}
+
+.dark .cv-result-subtitle {
+    color: #9ca3af;
+}
+
+/* Chip kecil untuk status/prediction */
+.cv-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.1rem 0.5rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    background-color: rgba(56, 189, 248, 0.12);
+    color: #0ea5e9;
+}
+
+.dark .cv-chip {
+    background-color: rgba(56, 189, 248, 0.18);
+    color: #7dd3fc;
+}
+
+.cv-result-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem 1.25rem;
+    font-size: 0.85rem;
+}
+
+.cv-result-item {
+    min-width: 0;
+}
+
+.cv-label {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #9ca3af;
+    margin-bottom: 0.15rem;
+}
+
+.dark .cv-label {
+    color: #d1d5db;
+}
+
+.cv-value {
+    font-weight: 500;
+    color: var(--color-text-light);
+}
+
+.dark .cv-value {
+    color: #e5e7eb;
+}
+
+.cv-divider {
+    border-top: 1px solid var(--color-border-light);
+    margin: 0.75rem 0;
+}
+
+.dark .cv-divider {
+    border-color: #374151;
+}
+
 .file-list {
     margin-top: 1rem;
     text-align: left;
@@ -951,6 +1076,60 @@ html, body {
 .remove-file-btn:hover { color: #dc2626; background-color: #d1d5db; }
 .dark .remove-file-btn { color: #9ca3af; }
 .dark .remove-file-btn:hover { color: #f87171; background-color: #6b7280; }
+
+/* --- CLOUDVISION PREVIEW & RESULT --- */
+.cv-analysis-wrapper {
+    margin-top: 0.75rem;
+}
+
+.cv-preview-image {
+    width: 100%;
+    max-height: 240px;
+    object-fit: cover;
+    border-radius: 0.75rem;
+    margin-top: 0.75rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.cv-result-box {
+    margin-top: 0.75rem;
+    padding: 0.75rem 0.9rem;
+    border-radius: 0.75rem;
+    background-color: var(--color-bg-inner-light);
+    font-size: 0.875rem;
+    text-align: left;
+}
+
+.dark .cv-result-box {
+    background-color: #111827;
+}
+
+.cv-result-box h3 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+}
+
+.cv-result-suggestions {
+    margin-top: 0.75rem;
+    text-align: left;
+}
+
+.cv-suggestions-list {
+    margin: 0.25rem 0 0;
+    padding-left: 1.25rem;
+    font-size: 0.875rem;
+    color: #4b5563;
+}
+
+.dark .cv-suggestions-list {
+    color: #e5e7eb;
+}
+
+.cv-suggestions-list li + li {
+    margin-top: 0.25rem;
+}
+
 
 
 /* --- BUTTONS --- */
@@ -1173,6 +1352,139 @@ html, body {
     white-space: nowrap;
     padding-right: 12px;
 }
+
+.popup-divider {
+    border-top: 1px solid var(--color-border-light);
+    margin: 8px 0;
+}
+
+.dark .popup-divider {
+    border-color: #374151;
+}
+
+.popup-subheader {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #111827;
+}
+
+.dark .popup-subheader {
+    color: #f9fafb;
+}
+
+.popup-metric-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+.popup-metric-list li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2px;
+    color: #4b5563;
+}
+
+.dark .popup-metric-list li {
+    color: #d1d5db;
+}
+
+.popup-metric-list li span:first-child {
+    font-weight: 500;
+    color: #9ca3af;
+}
+
+.popup-note {
+    margin-top: 4px;
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+.dark .popup-note {
+    color: #9ca3af;
+}
+
+.popup-raw-json {
+    font-size: 0.7rem;
+    max-height: 120px;
+    overflow: auto;
+    background: rgba(15, 23, 42, 0.04);
+    padding: 4px 6px;
+    border-radius: 4px;
+}
+
+.dark .popup-raw-json {
+    background: rgba(15, 23, 42, 0.65);
+}
+
+.popup-divider {
+    border-top: 1px solid var(--color-border-light);
+    margin: 8px 0;
+}
+
+.dark .popup-divider {
+    border-color: #374151;
+}
+
+.popup-subheader {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #111827;
+}
+
+.dark .popup-subheader {
+    color: #f9fafb;
+}
+
+.popup-metric-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+.popup-metric-list li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2px;
+    color: #4b5563;
+}
+
+.dark .popup-metric-list li {
+    color: #d1d5db;
+}
+
+.popup-metric-list li span:first-child {
+    font-weight: 500;
+    color: #9ca3af;
+}
+
+.popup-note {
+    margin-top: 4px;
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+.dark .popup-note {
+    color: #9ca3af;
+}
+
+.popup-raw-json {
+    font-size: 0.7rem;
+    max-height: 120px;
+    overflow: auto;
+    background: rgba(15, 23, 42, 0.04);
+    padding: 4px 6px;
+    border-radius: 4px;
+}
+
+.dark .popup-raw-json {
+    background: rgba(15, 23, 42, 0.65);
+}
+
 
 /* --- SCROLLBAR STYLES (Copied from original) --- */
 ::-webkit-scrollbar {
